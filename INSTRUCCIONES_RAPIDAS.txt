@@ -1,0 +1,21 @@
+INSTRUCCIONES RÁPIDAS PARA DEJAR EL RSVP FUNCIONANDO
+
+1) Crea una hoja de Google Sheets con estas columnas en la fila 1:
+Fecha de envío | Nombre | Teléfono | Asistencia | Número de invitados | Mensaje
+
+2) Abre Extensiones > Apps Script y pega el contenido del archivo:
+   google_apps_script_rsvp.gs
+
+3) Publica como aplicación web:
+   - Ejecutar como: Tú
+   - Acceso: Anyone
+
+4) Copia la URL que te genere Google Apps Script.
+
+5) Abre index.html y reemplaza esta línea:
+   const APPS_SCRIPT_URL = '';
+
+   por algo así:
+   const APPS_SCRIPT_URL = 'PEGA_AQUÍ_TU_URL';
+
+6) Publica la carpeta en GitHub Pages, Netlify o cualquier hosting estático.
